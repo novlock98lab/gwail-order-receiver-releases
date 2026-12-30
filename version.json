@@ -1,12 +1,12 @@
 {
-  "version": "0.4.1",
-  "tag": "v0.4.1",
-  "asset": "GwailOrderReceiver-v0.4.1-windows.zip",
-  "size": 13502674,
-  "sha256": "a81c99b6c4cca5e6d000d59b6769076cb3aae8d0c647444afa11172a4981c25a",
-  "exe_sha256": "4865ebc247332f6b8d8d2edb9b7477856d836e7e2fa11c5c0902117ecea2f9eb",
-  "released_at": "2026-12-30T13:37:07Z",
-  "release_url": "https://github.com/novlock98lab/gwail-order-receiver-releases/releases/tag/v0.4.1",
+  "version": "0.4.2",
+  "tag": "v0.4.2",
+  "asset": "GwailOrderReceiver-v0.4.2-windows.zip",
+  "size": 13738428,
+  "sha256": "9e6fe32b54c4c38bc30a0eeba8685102798cbfadad2984056003efb0f1b838e4",
+  "exe_sha256": "f99547ea01a9087200058a4db14ed593e6ab6420cd7da6f2bdaf82e42dc0ff3f",
+  "released_at": "2026-12-30T14:10:52Z",
+  "release_url": "https://github.com/novlock98lab/gwail-order-receiver-releases/releases/tag/v0.4.2",
   "source_repo": "novlock98lab/gwail-order-receiver",
-  "workflow_run": "https://github.com/novlock98lab/gwail-order-receiver/actions/runs/52760843268"
+  "workflow_run": "https://github.com/novlock98lab/gwail-order-receiver/actions/runs/52766506428"
 }
